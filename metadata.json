@@ -1,0 +1,8 @@
+{
+  "name": "LetterMood - Visualize my speaking emotions",
+  "description": "An AI-powered handwriting and paper composition app featuring speech-to-text, personal handwriting profiles, and AI background generation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
